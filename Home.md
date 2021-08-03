@@ -1,11 +1,11 @@
-**# Research Question:**
-**Is there a relation between COVID-19 vaccinations and people admitted to Intensive Critical Care units in Canada? **
+# Research Question:
+Is there a relation between COVID-19 vaccinations and people admitted to Intensive Critical Care units in Canada? 
 
-## # **Introduction: **
+# Introduction:
 
 Discovering novel trends, metrics, and analyses in data collected on COVID-19 can set precedents for future interactions between humans and novel viruses. Using datasets from the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University created the opportunity to explore global demographic, timeseries, morbidity, and institutional forms of data. Applying machine learning techniques to these datasets allow us to model various features of interest in a global and local context. The analyses within this report are inferential in nature, given that the Global Pandemic is still ongoing. The datasets used within the analyses are time-sensitive in nature, and can be considered time-series datasets. 
 
-## # **Data Description**
+# Data Description
 
 The “Our World in Data COVID Vaccination data repository”, was chosen because of it s up-to-date vaccination features and it shares the same data source for “total_cases'' and “total_deaths'' that the CSSE at Johns Hopkins University uses. The features of interest from  this dataset that were used to conduct the final analyses were:
 
