@@ -20,6 +20,19 @@ The “Our World in Data COVID Vaccination data repository”, was chosen becaus
 **People_fully_vaccinated:** number of people that have taken all doses of a vaccine 
 **New_vaccinations:** number of first doses approved to be administered 
 
+# Techniques Used:
+
+To investigate if a relationship existed between COVID-19 vaccinations and people admitted to ICU units in Canadian hospitals from COVID-related ailments, a comparison between a linear regression and LASSO linear regression was completed to infer the best features to use in  a future analysis. The predictor features were: people_vaccinated, people_fully_vaccinated, new_vaccinations. The outcome variable was: icu_patients. To confirm the choice of the features for the linear regression  a correlation matrix was used. 
+
+A comparison of the coefficients of the LASSO Regression and the Linear Regression demonstrate that the LASSO regression identifies both people_vaccinated and total_vaccinations features as having the least impact on the outcome feature icu_patients. This comparison gives an indication of the features responsible for changes in the outcome variable. The first graph titled "Model Coefficients" demonstrates the coefficients of the  LASSO regression and the second graph titled "Model Coefficients" demonstrates the coefficients of the Linear Regression.
+
+A computation of the Autocorrelation also known as the Lag was important for the time series features in this analysis. The autocorrelation determines the mean similarity between a predicted time series output and a shifted version of the predicted output,  as a function to account for delay between the two. The output of the predicted variable icu_patients was used as input for an autocorrelation function curve demonstrated in the notebook.  The x axis displays the number of lags and the y-axis displays the autocorrelation at the number of lags. By default, the plot starts at lag = 0 and the autocorrelation will always be 1 at lag = 0. The autocorrelation curves are demonstrating the lag from the 0 - 41. The notebook also computes the autocorrelation curves with seasonality removed. 
+
+# Discussion:
+
+Applying Linear Regression techniques to COVID-19 data can increase the potential of running into the problem of Multicollinearity. Much of the features collected in the COVID-19 datasets in this report are related in some way. Given the nature of the data being collected, it is fairly difficult to assume that each data point is independent of each other. Each data point is being collected in the same domain, and new factors for causation are being put forward by leading experts every day. The analysis focused on the effect of the vaccinations on ICU levels in Canada, and there was a linear relationship. However, it can be easily noted that vaccinations and ICU visits are not completely independent of each other. This is not producing any novel knowledge, although I think the analysis can serve as a reminder that the data scientists making predictions at the moment only have a partial outlook on the problem. The datasets are time series in nature, resulting in a limited amount of data to be used from the beginning of the analysis. 
+
+
 
 
 
